@@ -1,5 +1,7 @@
 .venv/
 venv/
+statifiles/
+staticfiles
 .logs/
 logs/
 *.log
